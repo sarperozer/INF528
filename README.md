@@ -4,6 +4,7 @@
 Group: Sarper Özer (26411004) · Bahadır Atılgan (26411001) · Şamil Bilal Özaydın (26411013)
 
 - **GitHub repository:** `https://github.com/sarperozer/INF528`
+- **Pull request:** `https://github.com/turhansultan/INF528/pull/1`
 
 ## How to run
 
